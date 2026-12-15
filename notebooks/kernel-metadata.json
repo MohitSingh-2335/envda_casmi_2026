@@ -1,0 +1,19 @@
+{
+  "id": "mohitsingh955/casmi-2026-hybrid-submission",
+  "title": "CASMI 2026 Hybrid Submission",
+  "code_file": "casmi26_submission.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": "true",
+  "enable_gpu": "false",
+  "enable_tpu": "false",
+  "enable_internet": "false",
+  "dataset_sources": [
+    "mohitsingh955/casmi26-hybrid-artifacts"
+  ],
+  "competition_sources": [
+    "enveda-CASMI26-molecule-id-mass-spectra"
+  ],
+  "kernel_sources": [],
+  "model_sources": []
+}
