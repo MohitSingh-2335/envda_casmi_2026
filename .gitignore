@@ -221,3 +221,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Extra
+details/
+data/
+artifacts/
+submissions/
+*.parquet
+*.zip
+*.pt
+*.ckpt
+*.pkl
+*.npz
